@@ -1,7 +1,7 @@
 # Bootstrap com tela (noVNC) — roda só quando é preciso criar/renovar a sessão.
 #
 #   docker compose -f ops/sessao/compose.bootstrap.yaml up --build
-#   ssh -L 6080:127.0.0.1:6080 pedro@10.0.0.42      # do seu computador
+#   ssh -L 6080:127.0.0.1:6080 pedro@10.0.0.33      # do seu computador
 #   abrir http://localhost:6080/vnc.html            # logar ali dentro
 #
 # Ao detectar a área autenticada, salva o estado no MESMO volume que o loop usa

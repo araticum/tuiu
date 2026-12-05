@@ -21,7 +21,7 @@
 #   bash ops/deploy_araticum.sh
 set -euo pipefail
 
-HOST="${TUIU_HOST:-pedro@10.0.0.42}"
+HOST="${TUIU_HOST:-pedro@10.0.0.33}"
 DESTINO="${TUIU_DESTINO:-/home/pedro/tuiu}"
 
 echo "==> enviando código para ${HOST}:${DESTINO}"

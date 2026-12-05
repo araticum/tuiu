@@ -17,8 +17,8 @@ Abre o Transferegov, espera você logar (gov.br), e ao detectar a área
 autenticada salva `storage_state.json`. Depois é só levar esse arquivo para o
 volume do container:
 
-    scp data/sessao/storage_state.json pedro@10.0.0.42:~/
-    ssh pedro@10.0.0.42 'docker run --rm -v tuiu_sessao:/d -v ~/storage_state.json:/s:ro \\
+    scp data/sessao/storage_state.json pedro@10.0.0.33:~/
+    ssh pedro@10.0.0.33 'docker run --rm -v tuiu_sessao:/d -v ~/storage_state.json:/s:ro \\
         alpine sh -c "cp /s /d/storage_state.json"'
 """
 

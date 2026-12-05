@@ -14,7 +14,7 @@ websockify --web /usr/share/novnc 6080 localhost:5900 >/dev/null 2>&1 &
 sleep 2
 
 echo "[bootstrap] abra no navegador:  http://localhost:6080/vnc.html"
-echo "[bootstrap] (via túnel:  ssh -L 6080:127.0.0.1:6080 pedro@10.0.0.42 )"
+echo "[bootstrap] (via túnel:  ssh -L 6080:127.0.0.1:6080 pedro@10.0.0.33 )"
 echo "[bootstrap] faça o login gov.br na janela que aparecer."
 
 exec python /app/ingest/portal/bootstrap_sessao.py --espera-max "${TUIU_BOOTSTRAP_ESPERA:-900}"
